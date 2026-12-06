@@ -1,0 +1,32 @@
+[
+  {
+    "id": "agentic-rag-production",
+    "title": "Designing Agentic RAG Pipelines for Production",
+    "excerpt": "How to move beyond naive vector similarity search with query routing, self-correction loops, and hybrid retrieval.",
+    "content": "Retrieval-Augmented Generation (RAG) has evolved far beyond embed-and-retrieve. In production systems, naive top-k vector search frequently fails on multi-hop questions, ambiguous queries, and structured data lookups.\n\nBy introducing an agentic routing layer, the system can decide whether to query a vector store, run a SQL/keyword search, or decompose a complex question into sub-queries. Adding a lightweight grader step before generation dramatically reduces hallucinations and improves citation accuracy.\n\nKey takeaways:\n1. Use hybrid search (dense + BM25) as your default baseline.\n2. Add a query-rewriting step for conversational context.\n3. Enforce structured citations and fallback responses when confidence is low.",
+    "date": "2026-11-18",
+    "readTime": "6 min read",
+    "category": "AI Engineering",
+    "tags": ["RAG", "LLM Agents", "Vector DB"]
+  },
+  {
+    "id": "interactive-3d-web-r3f",
+    "title": "Building Performant 3D Experiences with React Three Fiber",
+    "excerpt": "Practical techniques for keeping 60fps in Next.js apps using instancing, memoization, and selective post-processing.",
+    "content": "Integrating Three.js into a modern Next.js portfolio can easily tank Lighthouse scores if not managed carefully. The key is treating the 3D canvas as a progressive enhancement.\n\nUsing React Three Fiber (R3F), we can isolate the WebGL canvas in a client component, dynamically import heavy scenes, and use instanced meshes for particle fields. Always dispose of geometries and materials on unmount, and throttle frame-loop updates when the canvas is off-screen.\n\nResult: smooth 60fps visuals without blocking first contentful paint.",
+    "date": "2026-10-29",
+    "readTime": "5 min read",
+    "category": "Frontend",
+    "tags": ["Three.js", "Next.js", "Performance"]
+  },
+  {
+    "id": "evals-for-llm-apps",
+    "title": "Why Evals Are the Most Underrated Part of AI Products",
+    "excerpt": "A practical framework for building deterministic and LLM-as-a-judge evaluation suites before shipping prompt changes.",
+    "content": "Shipping prompt or model updates without automated evaluations is like deploying backend code without tests. Even a small wording tweak can silently regress edge cases.\n\nStart with a golden dataset of 30–50 real user queries. Pair deterministic checks (JSON schema validity, latency, token budget) with an LLM-as-a-judge rubric for faithfulness and relevance. Run this suite in CI on every prompt change.\n\nYou don't need a massive platform to start—a simple TypeScript or Python script that outputs a pass/fail diff is enough to catch 80% of regressions.",
+    "date": "2026-09-14",
+    "readTime": "4 min read",
+    "category": "AI Engineering",
+    "tags": ["Evals", "LLMs", "Testing"]
+  }
+]
