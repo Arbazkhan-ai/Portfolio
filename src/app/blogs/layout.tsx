@@ -33,7 +33,12 @@ export default function BlogsLayout({
     jobTitle: "AI Engineer & System Architect",
     description:
       "Solving complex problems with Deep Learning and Autonomous Systems.",
-    sameAs: ["https://github.com/Arbazkhan-ai"],
+    image: "/uploads/profile_(1).png",
+    sameAs: [
+      "https://github.com/Arbazkhan-ai",
+      "https://www.linkedin.com/in/arbaz-khan-3az",
+      "https://www.instagram.com/arbazkhan_ai",
+    ],
   };
 
   return (
