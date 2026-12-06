@@ -2,7 +2,7 @@
 import React from "react";
 import HeroScene from "@/components/scene/HeroScene";
 import { motion, Variants } from "framer-motion";
-import { ArrowRight, Sparkles, Github, Linkedin } from "lucide-react";
+import { ArrowRight, Sparkles, Github, Linkedin, Cpu, Terminal } from "lucide-react";
 
 const variants: Variants = {
     hidden: { opacity: 0, y: 30 },
@@ -61,11 +61,15 @@ export default function Hero() {
                     animate="visible"
                     className="text-center space-y-8 max-w-4xl"
                 >
-                    {/* Role badge */}
-                    <motion.div variants={variants} className="flex items-center justify-center gap-2">
+                    {/* Role badge + AI System Status */}
+                    <motion.div variants={variants} className="flex flex-wrap items-center justify-center gap-3">
                         <span className="section-label">
                             <Sparkles className="w-3 h-3" />
                             {heroData.role}
+                        </span>
+                        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-mono bg-emerald-500/10 text-emerald-600 border border-emerald-500/20">
+                            <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                            NEURAL_CORE: ONLINE · 18ms
                         </span>
                     </motion.div>
 
@@ -98,6 +102,27 @@ export default function Hero() {
                         <a href="#contact" className="btn-outline">
                             {heroData.ctaContact}
                         </a>
+                    </motion.div>
+
+                    {/* AI Engineering Stack Strip */}
+                    <motion.div
+                        variants={variants}
+                        className="pt-2 flex flex-wrap items-center justify-center gap-2 max-w-2xl mx-auto"
+                    >
+                        {[
+                            { icon: Terminal, label: "LangGraph & Multi-Agent" },
+                            { icon: Cpu, label: "PyTorch / YOLOv8" },
+                            { icon: Sparkles, label: "RAG & Vector DBs" },
+                            { icon: Cpu, label: "Voice & Vision AI" },
+                        ].map((item) => (
+                            <span
+                                key={item.label}
+                                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-mono bg-black/[0.03] border border-black/[0.08] text-[var(--color-text-secondary)]"
+                            >
+                                <item.icon className="w-3 h-3 text-[var(--color-accent-blue)]" />
+                                {item.label}
+                            </span>
+                        ))}
                     </motion.div>
 
                     {/* Social Links */}
@@ -139,6 +164,7 @@ export default function Hero() {
                     />
                 </motion.div>
             </div>
+
         </section>
     );
 }
