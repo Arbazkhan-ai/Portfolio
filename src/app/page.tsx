@@ -1,6 +1,3 @@
-"use client";
-import { useState } from "react";
-import { AnimatePresence } from "framer-motion";
 import Navbar from "@/components/layout/Navbar";
 import Hero from "@/components/sections/Hero";
 import SkillsMarquee from "@/components/ui/SkillsMarquee";
@@ -10,18 +7,11 @@ import Projects from "@/components/sections/Projects";
 import Services from "@/components/sections/Services";
 import Testimonials from "@/components/sections/Testimonials";
 import Contact from "@/components/sections/Contact";
-import BootSequence from "@/components/ui/BootSequence";
 
 export default function Home() {
-  const [booted, setBooted] = useState(false);
-
   return (
     <main className="min-h-screen bg-[var(--color-bg-primary)] text-[var(--color-text-primary)] selection:bg-[var(--color-accent-blue)] selection:text-[var(--color-text-primary)]">
-      <AnimatePresence>
-        {!booted && <BootSequence onComplete={() => setBooted(true)} />}
-      </AnimatePresence>
-
-      <div className={`transition-opacity duration-1000 ${booted ? 'opacity-100' : 'opacity-0'}`}>
+      <div>
         {/* Global Background Layers */}
         <div className="grid-bg" />
         <div className="radial-glow-bg" />

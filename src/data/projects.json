@@ -198,60 +198,6 @@
         }
     },
     {
-        "id": 6,
-        "title": "PipMaster Pro",
-        "category": "FinTech / Flutter App",
-        "description": "Professional forex trading pip calculator and risk management app built with Flutter. Features real-time P&L calculations, risk manager, trade history with PDF export, and a premium dark UI.",
-        "link": "https://github.com/Arbazkhan-ai/Master-pip-Vibe-coding",
-        "githubLink": "https://github.com/Arbazkhan-ai/Master-pip-Vibe-coding",
-        "color": "var(--color-accent-violet)",
-        "image": "/master-pip.png",
-        "tags": [
-            "Flutter",
-            "Dart",
-            "FinTech",
-            "Trading",
-            "Mobile App"
-        ],
-        "details": {
-            "problem": "Forex traders often struggle with rapid risk calculation. Calculating pip values, lot sizes, and potential profit/loss across different currency pairs under pressure leads to poor risk management and blown accounts.",
-            "whyIUsedThis": "Flutter and Dart were the perfect combination for this FinTech app. Flutter's UI engine allowed me to create a highly responsive, premium dark-mode interface with smooth animations that traders love. Dart's strong typing ensures precision in financial calculations where floating-point errors are unacceptable.",
-            "features": [
-                "Real-time pip value calculator for major, minor, and exotic pairs",
-                "Advanced risk management tool (Lot size calculation based on account equity)",
-                "Trade history logging and performance analytics",
-                "One-click professional PDF report generation",
-                "Stunning, buttery-smooth custom UI tailored for traders"
-            ]
-        }
-    },
-    {
-        "id": 7,
-        "title": "AI Emergency Trigger",
-        "category": "AI / System",
-        "description": "An emergency trigger system powered by AI to automatically alert and respond in critical situations.",
-        "link": "https://github.com/Arbazkhan-ai/ai-emergency-trigger",
-        "githubLink": "https://github.com/Arbazkhan-ai/ai-emergency-trigger",
-        "color": "var(--color-accent-blue)",
-        "image": "/ai-emergency.png",
-        "tags": [
-            "AI",
-            "Emergency",
-            "System"
-        ],
-        "details": {
-            "problem": "In critical emergencies, every second counts. Traditional alarm systems require manual activation, which is often impossible if the victim is incapacitated or under immediate threat.",
-            "whyIUsedThis": "I utilized advanced AI anomaly detection algorithms to monitor environmental signals (sound, motion, and visual cues). By processing these inputs locally, the system can instantly trigger alerts without relying on a human intermediary. This ensures zero latency in dispatching SOS signals.",
-            "features": [
-                "Automated anomaly detection utilizing multi-modal AI",
-                "Zero-latency localized processing for immediate response",
-                "Integration with emergency broadcasting APIs",
-                "Failsafe mechanisms to prevent false positives",
-                "24/7 autonomous monitoring system"
-            ]
-        }
-    },
-    {
         "id": 8,
         "title": "Sketch to 3D Model",
         "category": "Computer Vision / 3D",
@@ -274,58 +220,6 @@
                 "Support for rough, unrefined concept art",
                 "Export capabilities directly into game engines (Unity/Unreal)",
                 "Automated UV mapping and basic shading"
-            ]
-        }
-    },
-    {
-        "id": 9,
-        "title": "Rambows Hands",
-        "category": "Computer Vision",
-        "description": "Hand tracking and gesture recognition project built with Python.",
-        "link": "https://github.com/Arbazkhan-ai/rambows-Hands",
-        "githubLink": "https://github.com/Arbazkhan-ai/rambows-Hands",
-        "color": "var(--color-accent-pink)",
-        "image": "/rambows-hands.png",
-        "tags": [
-            "Python",
-            "Hand Tracking",
-            "Computer Vision"
-        ],
-        "details": {
-            "problem": "Traditional human-computer interaction relies heavily on keyboards and mice. In AR/VR, robotics, and accessibility, there is a massive need for intuitive, touchless gesture control systems that understand intricate hand movements.",
-            "whyIUsedThis": "I built this using Python because of its unparalleled speed in prototyping computer vision pipelines. By integrating lightweight pose estimation models, I achieved high-FPS hand tracking on standard CPUs. This architecture ensures the project is highly accessible without needing expensive graphic cards.",
-            "features": [
-                "High-FPS real-time hand landmark tracking",
-                "Custom gesture recognition engine (pinch, swipe, grab)",
-                "Touchless UI navigation capabilities",
-                "Multi-hand detection support",
-                "Low-latency processing optimized for standard webcams"
-            ]
-        }
-    },
-    {
-        "id": 10,
-        "title": "Cineverse",
-        "category": "Web Development",
-        "description": "A cinematic universe web application built using HTML and modern web technologies.",
-        "link": "https://github.com/Arbazkhan-ai/cineverse",
-        "githubLink": "https://github.com/Arbazkhan-ai/cineverse",
-        "color": "var(--color-accent-cyan)",
-        "image": "/cineverse.png",
-        "tags": [
-            "HTML",
-            "Web Dev",
-            "UI/UX"
-        ],
-        "details": {
-            "problem": "Movie databases and streaming platforms often suffer from cluttered, overly complex user interfaces. Users want an immersive, visually striking platform to discover and explore cinematic content.",
-            "whyIUsedThis": "I focused on fundamental web technologies (HTML, CSS) combined with modern UI/UX principles to ensure maximum performance and accessibility. By avoiding heavy framework overhead for the core structure, the site delivers a blazing-fast, cinematic browsing experience with stunning micro-animations.",
-            "features": [
-                "Highly responsive, mobile-first cinematic grid layout",
-                "Smooth page transitions and hover micro-animations",
-                "Dynamic filtering and search capabilities",
-                "Integration with movie database APIs for live data",
-                "Premium dark-mode aesthetics"
             ]
         }
     }
